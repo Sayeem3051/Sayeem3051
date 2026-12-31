@@ -18,20 +18,20 @@ SANS = "Arial,Helvetica,sans-serif"
 def esc(s): return html.escape(str(s), quote=True)
 
 STYLE = """<style>
-.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.rise{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
 .fade{animation:fade .9s ease-out both}
 .pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
 .growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
 .growy{transform-box:fill-box;transform-origin:50% 100%;animation:growy .8s cubic-bezier(.2,.8,.2,1) both}
-.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite alternate}
+.pulse{animation:pulse 3.2s ease-in-out infinite alternate}
 .floaty{animation:floaty 5s ease-in-out infinite alternate}
-.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 24s linear infinite}
 @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 @keyframes pop{from{opacity:0;transform:scale(.55)}60%{opacity:1;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
 @keyframes growx{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
 @keyframes growy{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
-@keyframes pulse{from{opacity:.55;transform:scale(.82)}to{opacity:1;transform:scale(1.18)}}
+@keyframes pulse{from{opacity:.35}to{opacity:1}}
 @keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-12px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
@@ -41,7 +41,7 @@ def animate(body):
     n = [0]
     def delay():
         n[0] += 1
-        return min(n[0] * 0.055, 1.25)
+        return min(n[0] * 0.035, 0.9)
     def text_repl(m):
         tag = m.group(0)
         if 'class=' in tag: return tag
@@ -58,7 +58,7 @@ def animate(body):
     def circle_repl(m):
         tag = m.group(0)
         if 'class=' in tag: return tag
-        return tag.replace('<circle ', f'<circle class="pulse" style="animation-delay:{delay():.2f}s" ', 1)
+        return tag.replace('<circle ', f'<circle class="fade" style="animation-delay:{delay():.2f}s" ', 1)
     body = re.sub(r'<circle [^>]+/>', circle_repl, body)
     return body
 
@@ -106,7 +106,7 @@ def rings(cx, cy, radii, color="#26262e"):
     return "".join(f'<circle class="fade" cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{color}" stroke-width="1.5"/>' for r in radii)
 
 def arrow(cx, cy, fill="#0d0d10", color="#fbfaf5", r=17):
-    return (f'<circle class="pulse" cx="{cx}" cy="{cy}" r="{r}" fill="{fill}"/>'
+    return (f'<circle class="pop" cx="{cx}" cy="{cy}" r="{r}" fill="{fill}"/>'
             f'<path class="fade" d="M{cx-6} {cy+6} L{cx+6} {cy-6} M{cx-1} {cy-7} L{cx+7} {cy-7} L{cx+7} {cy+1}" '
             f'fill="none" stroke="{color}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>')
 
