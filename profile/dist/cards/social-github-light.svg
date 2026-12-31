@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="128" viewBox="0 0 450 128" role="img" aria-label="GitHub: Sayeem3051"><title>GitHub: Sayeem3051</title><style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .9s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.growy{transform-box:fill-box;transform-origin:50% 100%;animation:growy .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite alternate}
+.floaty{animation:floaty 5s ease-in-out infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.55)}60%{opacity:1;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+@keyframes growx{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@keyframes growy{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+@keyframes pulse{from{opacity:.55;transform:scale(.82)}to{opacity:1;transform:scale(1.18)}}
+@keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><clipPath id="c62"><rect class="fade" style="animation-delay:0.22s" x="8" y="8" width="434" height="112" rx="30"/></clipPath></defs><g clip-path="url(#c62)"><rect class="fade" style="animation-delay:0.28s" x="8" y="8" width="434" height="112" rx="30" fill="#ffffff"/><circle class="pop" cx="62" cy="64" r="27" fill="#0d0d10"/><text class="rise" style="animation-delay:0.06s" x="62" y="73" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="800" fill="#fbfaf5" text-anchor="middle">G</text><text class="rise" style="animation-delay:0.11s" x="108" y="60" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="800" fill="#0d0d10" text-anchor="start">GitHub</text><text class="rise" style="animation-delay:0.17s" x="108" y="90" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="400" fill="#6f6c66" text-anchor="start">Sayeem3051</text></g></svg>
