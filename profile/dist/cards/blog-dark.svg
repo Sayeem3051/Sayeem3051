@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210" role="img" aria-label="Portfolio: building cloud, AI and open source in public"><title>Portfolio: building cloud, AI and open source in public</title><style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .9s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.growy{transform-box:fill-box;transform-origin:50% 100%;animation:growy .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite alternate}
+.floaty{animation:floaty 5s ease-in-out infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.55)}60%{opacity:1;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+@keyframes growx{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@keyframes growy{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+@keyframes pulse{from{opacity:.55;transform:scale(.82)}to{opacity:1;transform:scale(1.18)}}
+@keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><clipPath id="c59"><rect class="fade" style="animation-delay:0.22s" x="8" y="8" width="884" height="194" rx="30"/></clipPath></defs><g clip-path="url(#c59)"><rect class="fade" style="animation-delay:0.28s" x="8" y="8" width="884" height="194" rx="30" fill="#0d0d10"/><path class="fade" d="M892 84 A126 126 0 0 0 766 202 L892 202 Z" fill="#ffb21e"/><path class="pop" d="M820 134 Q822.88 147.12 836 150 Q822.88 152.88 820 166 Q817.12 152.88 804 150 Q817.12 147.12 820 134 Z" fill="#0d0d10"/><text class="rise" style="animation-delay:0.06s" x="44" y="64" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="700" fill="#c8f25a" text-anchor="start" letter-spacing="2.5">PORTFOLIO</text><text class="rise" style="animation-delay:0.11s" x="42" y="118" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="800" fill="#fbfaf5" text-anchor="start">Building cloud, AI and open source in public</text><text class="rise" style="animation-delay:0.17s" x="44" y="162" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="500" fill="#8a867d" text-anchor="start">github.com/Sayeem3051/Portfolio</text></g></svg>
