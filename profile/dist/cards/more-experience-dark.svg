@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="92" viewBox="0 0 450 92" role="img" aria-label="Full profile on LinkedIn"><title>Full profile on LinkedIn</title><style>
 .rise{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.cardin{animation:fade .45s ease-out both}
 .fade{animation:fade .9s ease-out both}
 .pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
 .growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
@@ -16,4 +17,4 @@
 @keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-12px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><defs><clipPath id="c25"><rect class="pop" style="animation-delay:0.07s" x="8" y="8" width="434" height="76" rx="30"/></clipPath></defs><g clip-path="url(#c25)"><rect class="pop" style="animation-delay:0.11s" x="8" y="8" width="434" height="76" rx="30" fill="#0d0d10"/><text class="rise" style="animation-delay:0.04s" x="38" y="58" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fbfaf5" text-anchor="start">Full profile on LinkedIn</text><circle class="pop" cx="398" cy="46" r="19" fill="#c8f25a"/><path class="fade" d="M392 52 L404 40 M397 39 L405 39 L405 47" fill="none" stroke="#0d0d10" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
+</style><defs><clipPath id="c25"><rect x="8" y="8" width="434" height="76" rx="30"/></clipPath></defs><g class="cardin" clip-path="url(#c25)"><rect x="8" y="8" width="434" height="76" rx="30" fill="#0d0d10"/><text x="38" y="58" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" fill="#fbfaf5" text-anchor="start">Full profile on LinkedIn</text><circle cx="398" cy="46" r="19" fill="#c8f25a"/><path d="M392 52 L404 40 M397 39 L405 39 L405 47" fill="none" stroke="#0d0d10" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></g></svg>
