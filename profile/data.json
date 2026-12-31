@@ -7,10 +7,25 @@
   "stars_earned": 6,
   "forks_earned": 2,
   "languages": [
-    ["Python", 62],
-    ["JavaScript", 14],
-    ["TypeScript", 14],
-    ["HTML", 5],
-    ["Jupyter Notebook", 5]
+    [
+      "Python",
+      59
+    ],
+    [
+      "TypeScript",
+      18
+    ],
+    [
+      "JavaScript",
+      12
+    ],
+    [
+      "HTML",
+      6
+    ],
+    [
+      "Jupyter Notebook",
+      6
+    ]
   ]
 }
