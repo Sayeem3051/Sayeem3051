@@ -132,18 +132,18 @@ def hero(p):
     b += f'<rect class="pop" x="548" y="292" width="108" height="108" rx="26" fill="{PURPLE}" transform="rotate(-12 602 346)"/>'
     b += f'<path class="fade" d="M892 300 A150 150 0 0 0 742 432 L892 432 Z" fill="{ORANGE}"/>'
     b += sparkle(530, 150, 13, LIME) + sparkle(792, 352, 24, "#ffffff", "spin")
-    b += f'<rect x="574" y="40" width="282" height="34" rx="17" fill="{LIME}"/><circle cx="598" cy="57" r="6" fill="{DARKBG}"/>'
-    b += T(614, 62, "OPEN TO IT SUPPORT · 2026", 13, DARKBG, 700, MONO, spacing=1.5)
+    b += f'<rect x="516" y="40" width="340" height="34" rx="17" fill="{LIME}"/><circle cx="540" cy="57" r="6" fill="{DARKBG}"/>'
+    b += T(556, 62, "OPEN TO CLOUD ENGINEER ROLES", 13, DARKBG, 700, MONO, spacing=1.2)
     b += T(48, 66, "GITHUB.COM/SAYEEM3051", 14, LIME, 700, MONO, spacing=2.5)
     b += T(44, 162, "Abkari", 98, "#fbfaf5", 800) + T(44, 258, "Sayeem", 98, LIME, 800)
     b += T(48, 302, "Cloud & AI Developer", 27, "#fbfaf5", 700)
-    b += T(48, 332, "Building cloud projects, AI tools and open source.", 16.5, "#a9a69f")
-    for x, w, label in ((48, 196, "BCA (AI) · 2026"), (258, 218, "Open source daily")):
+    b += T(48, 332, "I build, deploy and troubleshoot cloud systems.", 16.5, "#a9a69f")
+    for x, w, label in ((48, 224, "AWS · Linux · Docker"), (286, 252, "Python · GitHub Actions")):
         b += f'<rect x="{x}" y="352" width="{w}" height="34" rx="17" fill="#25252b"/>'
         b += T(x+w/2, 374, label, 14, "#fbfaf5", 600, anchor="middle")
     b += T(48, 414, "Bengaluru, India · saeemabkari6@gmail.com", 13.5, "#8a867d", 400, MONO)
     return 900, 440, b
-save("hero", "Abkari Sayeem, Cloud and AI Developer, open to IT support roles", hero)
+save("hero", "Abkari Sayeem, Cloud and AI Developer, open to cloud engineer roles", hero)
 
 # ---------------- stats (purple) / activity (lime) ----------------
 def stats(p):
