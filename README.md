@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/hero-dark.svg"><img src="profile/dist/cards/hero-light.svg" width="100%" alt="Abkari Mohammed Sayeem, Cloud and AI Developer"></picture></a>
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/hero-v2-dark.svg"><img src="profile/dist/cards/hero-v2-light.svg" width="100%" alt="Abkari Mohammed Sayeem, Cloud and AI Developer"></picture></a>
 
 <a href="https://github.com/Sayeem3051"><img src="https://komarev.com/ghpvc/?username=Sayeem3051&label=PROFILE%20VIEWS&color=c8f25a&labelColor=1e1e22&style=flat-square" alt="Profile views"></a>
 
