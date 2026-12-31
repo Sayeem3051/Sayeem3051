@@ -19,6 +19,7 @@ def esc(s): return html.escape(str(s), quote=True)
 
 STYLE = """<style>
 .rise{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.cardin{animation:fade .45s ease-out both}
 .fade{animation:fade .9s ease-out both}
 .pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
 .growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
@@ -38,29 +39,8 @@ STYLE = """<style>
 </style>"""
 
 def animate(body):
-    n = [0]
-    def delay():
-        n[0] += 1
-        return min(n[0] * 0.035, 0.9)
-    def text_repl(m):
-        tag = m.group(0)
-        if 'class=' in tag: return tag
-        return tag.replace('<text ', f'<text class="rise" style="animation-delay:{delay():.2f}s" ', 1)
-    body = re.sub(r'<text [^>]*>', text_repl, body)
-    def rect_repl(m):
-        tag = m.group(0)
-        if 'class=' in tag: return tag
-        w = float(re.search(r'width="([0-9.]+)"', tag).group(1))
-        h = float(re.search(r'height="([0-9.]+)"', tag).group(1))
-        cls = "fade" if w > 400 and h > 80 else ("growx" if w > 90 and h <= 42 else "pop")
-        return tag.replace('<rect ', f'<rect class="{cls}" style="animation-delay:{delay():.2f}s" ', 1)
-    body = re.sub(r'<rect [^>]+/>', rect_repl, body)
-    def circle_repl(m):
-        tag = m.group(0)
-        if 'class=' in tag: return tag
-        return tag.replace('<circle ', f'<circle class="fade" style="animation-delay:{delay():.2f}s" ', 1)
-    body = re.sub(r'<circle [^>]+/>', circle_repl, body)
-    return body
+    # strip per-element entrance classes; whole card fades in as one (cardin)
+    return re.sub(r' class="(?:rise|fade|pop|growx|growy)"', '', body)
 
 def svg(w, h, label, body):
     if w >= 300 and h >= 120:
@@ -68,7 +48,7 @@ def svg(w, h, label, body):
         body += f'<circle class="pulse" cx="{w-62}" cy="{h-36}" r="4" fill="{ORANGE}"/>'
     cid = f"c{next(_counter)}"
     clipped = (f'<defs><clipPath id="{cid}"><rect x="8" y="8" width="{w-16}" height="{h-16}" rx="30"/></clipPath></defs>'
-               f'<g clip-path="url(#c{cid[1:]})">{body}</g>')
+               f'<g class="cardin" clip-path="url(#c{cid[1:]})">{body}</g>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" '
             f'role="img" aria-label="{esc(label)}"><title>{esc(label)}</title>{STYLE}{animate(clipped)}</svg>\n')
 
