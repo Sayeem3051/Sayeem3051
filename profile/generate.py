@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Generate Sayeem3051 profile README cards v2: bold colour-block design, animated.
 Original code. Layout/design language inspired by a reference profile; all data is Sayeem's."""
-import html, itertools, pathlib, re
+import html, itertools, json, pathlib, re
 
 OUT = pathlib.Path(__file__).parent / "dist" / "cards"
+_data_file = pathlib.Path(__file__).parent / "data.json"
+DATA = json.loads(_data_file.read_text()) if _data_file.exists() else {}
 OUT.mkdir(parents=True, exist_ok=True)
 _counter = itertools.count()
 
@@ -144,9 +146,9 @@ save("hero", "Abkari Sayeem, Cloud and AI Developer, open to IT support roles", 
 def stats(p):
     b = bg(450, 560, PURPLE)
     b += T(38, 62, "GITHUB · SINCE 2024", 13, LIME, 700, MONO, spacing=2) + sparkle(392, 168, 17, LIME)
-    b += T(34, 172, "48", 118, "#ffffff", 800)
+    b += T(34, 172, str(DATA.get("public_repos", 48)), 118, "#ffffff", 800)
     b += T(38, 212, "public repositories", 24, "#ffffff", 700)
-    b += T(38, 242, "19 original projects · 29 forks", 15, "#cfc4ff", 500, MONO)
+    b += T(38, 242, f'{DATA.get("original_projects", 19)} original projects · {DATA.get("forks_of_others", 29)} forks', 15, "#cfc4ff", 500, MONO)
     bars = [("Py", 13), ("JS", 3), ("TS", 3), ("HTML", 1), ("Nb", 1)]
     x = 42
     for label, v in bars:
@@ -154,8 +156,9 @@ def stats(p):
         b += f'<rect class="growy" x="{x}" y="{356-h}" width="34" height="{h}" rx="9" fill="{"#c8f25a" if label=="Py" else "#8f76ff"}"/>'
         b += T(x+17, 380, label, 12, "#cfc4ff", 600, MONO, "middle")
         x += 76
-    tiles = [("FOLLOWERS", "9"), ("FOLLOWING", "7"), ("STARS EARNED", "6"),
-             ("FORKS", "2"), ("ISSUES FILED", "3"), ("SINCE", "2024")]
+    tiles = [("FOLLOWERS", str(DATA.get("followers", 9))), ("FOLLOWING", str(DATA.get("following", 7))),
+             ("STARS EARNED", str(DATA.get("stars_earned", 6))), ("FORKS", str(DATA.get("forks_earned", 2))),
+             ("ISSUES FILED", "3"), ("SINCE", "2024")]
     for i, (k, v) in enumerate(tiles):
         tx, ty = 38 + (i % 3) * 130, 404 + (i // 3) * 74
         b += f'<rect x="{tx}" y="{ty}" width="118" height="62" rx="14" fill="#6d4bff"/>'
@@ -186,14 +189,15 @@ save("activity", "Daily open source contributor, 3 issues filed, preparing for G
 
 # ---------------- languages (blue) ----------------
 def languages(p):
-    data = [("Python", 62, LIME), ("JavaScript", 14, DARKBG), ("TypeScript", 14, ORANGE),
-            ("HTML", 5, "#ffffff"), ("Jupyter", 5, PURPLE)]
+    palette = [LIME, DARKBG, ORANGE, "#ffffff", PURPLE]
+    raw = DATA.get("languages") or [["Python", 62], ["JavaScript", 14], ["TypeScript", 14], ["HTML", 5], ["Jupyter Notebook", 5]]
+    data = [(name.replace("Jupyter Notebook", "Jupyter"), pct, palette[i % len(palette)]) for i, (name, pct) in enumerate(raw)]
     b = bg(900, 340, BLUE)
     b += f'<path class="fade" d="M892 8 L892 168 A160 160 0 0 1 732 8 Z" fill="{ORANGE}"/>'
     b += f'<rect class="pop" x="596" y="66" width="150" height="40" rx="20" fill="{LIME}" transform="rotate(-24 671 86)"/>'
     b += sparkle(764, 196, 30, "#ffffff", "spin") + dots(520, 52, 6, 4, "#0d4d80", gap=16, r=3)
     b += T(44, 64, "LANGUAGES · WHAT I BUILD WITH MOST", 13.5, "#083a63", 700, MONO, spacing=2)
-    b += T(40, 176, "Python", 112, DARKBG, 800) + T(438, 176, "62%", 52, "#ffffff", 800)
+    b += T(40, 176, data[0][0], 112, DARKBG, 800) + T(438, 176, f"{data[0][1]}%", 52, "#ffffff", 800)
     x = 44
     for name, pct, color in data:
         w = 812 * pct / 100
