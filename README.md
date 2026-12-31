@@ -50,6 +50,8 @@
 
 
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sayeem3051/Sayeem3051/output/github-snake-dark.svg"><img src="https://raw.githubusercontent.com/Sayeem3051/Sayeem3051/output/github-snake.svg" width="100%" alt="Snake eating the contribution grid"></picture>
+
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sayeem3051&bg_color=0e0e11&color=fbfaf5&line=c8f25a&point=c8f25a&area=true&hide_border=true" width="100%" alt="Contribution activity">
 
 
