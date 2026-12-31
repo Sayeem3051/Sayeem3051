@@ -1,41 +1,61 @@
-# 💫 About Me:
-<br>🔭 Working on AI, ML, and Generative AI projects  <br>🌱 Learning AWS, LLMs, MLOps, and Cloud Engineering  <br>👯 Open to collaborations on AI & cloud projects  <br>💬 Ask me about Python, ML, Deep Learning, and Streamlit.  <br>⚡ Fun fact: I learn best by building real projects<br>
+<!-- Generated cards live in profile/dist/cards. Regenerate with: python3 profile/generate.py -->
+
+<div align="center">
+
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/hero-dark.svg"><img src="profile/dist/cards/hero-light.svg" width="100%" alt="Abkari Mohammed Sayeem, Cloud and AI Developer"></picture></a>
+
+<a href="https://github.com/Sayeem3051"><img src="https://komarev.com/ghpvc/?username=Sayeem3051&label=PROFILE%20VIEWS&color=c8f25a&labelColor=1e1e22&style=flat-square" alt="Profile views"></a>
+
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/stats-dark.svg"><img src="profile/dist/cards/stats-light.svg" width="50%" alt="48 public repositories, 9 followers, on GitHub since 2024"></picture></a><a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/activity-dark.svg"><img src="profile/dist/cards/activity-light.svg" width="50%" alt="Open source contributor preparing for GSoC 2027"></picture></a>
+
+<a href="https://github.com/Sayeem3051?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/languages-dark.svg"><img src="profile/dist/cards/languages-light.svg" width="100%" alt="Top languages: Python 62%, JavaScript 14%, TypeScript 14%, HTML 5%, Jupyter 5%"></picture></a>
+
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/history-dark.svg"><img src="profile/dist/cards/history-light.svg" width="50%" alt="Journey: GitHub 2024, Labmentix 2025, BCA AI 2026"></picture></a><a href="https://github.com/search?q=author%3ASayeem3051+type%3Aissue&type=issues"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/merges-dark.svg"><img src="profile/dist/cards/merges-light.svg" width="50%" alt="Open-source issues filed in mitmproxy, prometheus and docker-py"></picture></a>
+
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/oss-dark.svg"><img src="profile/dist/cards/oss-light.svg" width="100%" alt="Contributing to cloud, DevOps and Python open source"></picture></a>
+
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/graph-dark.svg"><img src="profile/dist/cards/graph-light.svg" width="100%" alt="Focus areas: cloud support, AI, open source and Linux"></picture></a>
+
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/now-dark.svg"><img src="profile/dist/cards/now-light.svg" width="100%" alt="Now: building cloud and AI projects, looking for IT and cloud support roles"></picture></a>
+
+<a href="https://linkedin.com/in/sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/experience-dark.svg"><img src="profile/dist/cards/experience-light.svg" width="50%" alt="Experience: Labmentix internship, open source contributor"></picture></a><a href="https://linkedin.com/in/sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/education-dark.svg"><img src="profile/dist/cards/education-light.svg" width="50%" alt="BCA in Artificial Intelligence, 2026"></picture></a>
+
+<a href="https://cloud.layer5.io/user/06e10787-7902-4934-9e6b-e36f257451b2?tab=badges&badge=first-design"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/more-certs-dark.svg"><img src="profile/dist/cards/more-certs-light.svg" width="50%" alt="Layer5 Design Pioneer badge"></picture></a><a href="https://linkedin.com/in/sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/more-experience-dark.svg"><img src="profile/dist/cards/more-experience-light.svg" width="50%" alt="Full profile on LinkedIn"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/head-projects-dark.svg"><img src="profile/dist/cards/head-projects-light.svg" width="100%" alt="Featured projects"></picture>
+
+<a href="https://github.com/Sayeem3051/python-context-engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-python-context-engineer-dark.svg"><img src="profile/dist/cards/project-python-context-engineer-light.svg" width="33.33%" alt="python-context-engineer"></picture></a><a href="https://github.com/Sayeem3051/document-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-document-analysis-dark.svg"><img src="profile/dist/cards/project-document-analysis-light.svg" width="33.33%" alt="document-analysis"></picture></a><a href="https://github.com/Sayeem3051/rag-interview-assistant"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-rag-interview-assistant-dark.svg"><img src="profile/dist/cards/project-rag-interview-assistant-light.svg" width="33.33%" alt="rag-interview-assistant"></picture></a>
+
+<a href="https://github.com/Sayeem3051/Taskpilot-cloud-deployment"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-taskpilot-cloud-deployment-dark.svg"><img src="profile/dist/cards/project-taskpilot-cloud-deployment-light.svg" width="33.33%" alt="Taskpilot-cloud-deployment"></picture></a><a href="https://github.com/Sayeem3051/samcart-cloud-deployment"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-samcart-cloud-deployment-dark.svg"><img src="profile/dist/cards/project-samcart-cloud-deployment-light.svg" width="33.33%" alt="samcart-cloud-deployment"></picture></a><a href="https://github.com/Sayeem3051/Federated_Learning_CAIAS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/project-federated_learning_caias-dark.svg"><img src="profile/dist/cards/project-federated_learning_caias-light.svg" width="33.33%" alt="Federated_Learning_CAIAS"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/head-shipped-dark.svg"><img src="profile/dist/cards/head-shipped-light.svg" width="100%" alt="Recently shipped"></picture>
+
+<a href="https://github.com/Sayeem3051/python-context-engineer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-python-context-engineer-dark.svg"><img src="profile/dist/cards/repo-python-context-engineer-light.svg" width="33.33%" alt="python-context-engineer"></picture></a><a href="https://github.com/Sayeem3051/Taskpilot-cloud-deployment"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-taskpilot-cloud-deployment-dark.svg"><img src="profile/dist/cards/repo-taskpilot-cloud-deployment-light.svg" width="33.33%" alt="Taskpilot-cloud-deployment"></picture></a><a href="https://github.com/Sayeem3051/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-portfolio-dark.svg"><img src="profile/dist/cards/repo-portfolio-light.svg" width="33.33%" alt="Portfolio"></picture></a>
+
+<a href="https://github.com/Sayeem3051/samcart-cloud-deployment"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-samcart-cloud-deployment-dark.svg"><img src="profile/dist/cards/repo-samcart-cloud-deployment-light.svg" width="33.33%" alt="samcart-cloud-deployment"></picture></a><a href="https://github.com/Sayeem3051/Federated_Learning_CAIAS"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-federated_learning_caias-dark.svg"><img src="profile/dist/cards/repo-federated_learning_caias-light.svg" width="33.33%" alt="Federated_Learning_CAIAS"></picture></a><a href="https://github.com/Sayeem3051/movie-streaming"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/repo-movie-streaming-dark.svg"><img src="profile/dist/cards/repo-movie-streaming-light.svg" width="33.33%" alt="movie-streaming"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/head-writing-dark.svg"><img src="profile/dist/cards/head-writing-light.svg" width="100%" alt="Portfolio"></picture>
+
+<a href="https://github.com/Sayeem3051/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/blog-dark.svg"><img src="profile/dist/cards/blog-light.svg" width="100%" alt="Portfolio and projects on GitHub"></picture></a>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/stack-dark.svg"><img src="profile/dist/cards/stack-light.svg" width="100%" alt="Tech stack: AWS, Linux, Docker, Python, Flask, TensorFlow and more"></picture>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/head-connect-dark.svg"><img src="profile/dist/cards/head-connect-light.svg" width="100%" alt="Connect"></picture>
+
+<a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-github-dark.svg"><img src="profile/dist/cards/social-github-light.svg" width="25%" alt="GitHub: Sayeem3051"></picture></a><a href="https://linkedin.com/in/sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-linkedin-dark.svg"><img src="profile/dist/cards/social-linkedin-light.svg" width="25%" alt="LinkedIn: in/sayeem3051"></picture></a><a href="mailto:saeemabkari6@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-email-dark.svg"><img src="profile/dist/cards/social-email-light.svg" width="25%" alt="Email: saeemabkari6@gmail.com"></picture></a><a href="https://github.com/Sayeem3051/Portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/social-portfolio-dark.svg"><img src="profile/dist/cards/social-portfolio-light.svg" width="25%" alt="Portfolio"></picture></a>
 
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/sayeem3051) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:saeemabkari6@gmail.com) 
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-
-## 🏆 Open Source Achievements
-
-<p align="center">
-  <a href="https://cloud.layer5.io/user/06e10787-7902-4934-9e6b-e36f257451b2?tab=badges&badge=first-design">
-    <img src="https://badges.layer5.io/assets/badges/first-design/first-design.png" width="150" alt="Layer5 Design Pioneer - First Design Badge" />
-  </a>
-</p>
-
-<p align="center">
-  <strong>Layer5 Design Pioneer</strong>
-  <br />
-  Created my first cloud-native infrastructure design using Meshery Kanvas.
-  <br />
-  <a href="https://cloud.layer5.io/user/06e10787-7902-4934-9e6b-e36f257451b2?tab=badges&badge=first-design">
-    View Layer5 Profile
-  </a>
-</p>
+**More GitHub stats**
 
 
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=Sayeem3051&theme=dark&hide_border=true"
-    alt="Sayeem's GitHub Streak"
-  />
-</p>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sayeem3051&bg_color=0e0e11&color=fbfaf5&line=c8f25a&point=c8f25a&area=true&hide_border=true" width="100%" alt="Contribution activity">
 
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/footer-dark.svg"><img src="profile/dist/cards/footer-light.svg" width="100%" alt="Let's build something together"></picture>
+
+<a href="mailto:saeemabkari6@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/cta-email-dark.svg"><img src="profile/dist/cards/cta-email-light.svg" width="33.33%" alt="Email me"></picture></a><a href="https://linkedin.com/in/sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/cta-linkedin-dark.svg"><img src="profile/dist/cards/cta-linkedin-light.svg" width="33.33%" alt="LinkedIn"></picture></a><a href="https://github.com/Sayeem3051"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/dist/cards/cta-github-dark.svg"><img src="profile/dist/cards/cta-github-light.svg" width="33.33%" alt="GitHub"></picture></a>
+
+</div>
