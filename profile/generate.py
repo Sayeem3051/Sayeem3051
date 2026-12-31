@@ -143,7 +143,7 @@ def hero(p):
         b += T(x+w/2, 374, label, 14, "#fbfaf5", 600, anchor="middle")
     b += T(48, 414, "Bengaluru, India · saeemabkari6@gmail.com", 13.5, "#8a867d", 400, MONO)
     return 900, 440, b
-save("hero", "Abkari Sayeem, Cloud and AI Developer, open to cloud engineer roles", hero)
+save("hero-v2", "Abkari Sayeem, Cloud and AI Developer, open to cloud engineer roles", hero)
 
 # ---------------- stats (purple) / activity (lime) ----------------
 def stats(p):
