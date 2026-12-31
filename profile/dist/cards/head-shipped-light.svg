@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="104" viewBox="0 0 900 104" role="img" aria-label="Recently shipped"><title>Recently shipped</title><style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .9s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.growy{transform-box:fill-box;transform-origin:50% 100%;animation:growy .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite alternate}
+.floaty{animation:floaty 5s ease-in-out infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.55)}60%{opacity:1;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+@keyframes growx{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@keyframes growy{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+@keyframes pulse{from{opacity:.55;transform:scale(.82)}to{opacity:1;transform:scale(1.18)}}
+@keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><clipPath id="c28"><rect class="fade" style="animation-delay:0.17s" x="8" y="8" width="884" height="88" rx="30"/></clipPath></defs><g clip-path="url(#c28)"><rect class="fade" style="animation-delay:0.22s" x="8" y="8" width="884" height="88" rx="30" fill="#0d0d10"/><path class="pop" d="M52 38 Q54.52 49.48 66 52 Q54.52 54.52 52 66 Q49.48 54.52 38 52 Q49.48 49.48 52 38 Z" fill="#c8f25a"/><text class="rise" style="animation-delay:0.06s" x="82" y="64" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="800" fill="#fbfaf5" text-anchor="start">Recently shipped</text><text class="rise" style="animation-delay:0.11s" x="856" y="60" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5" font-weight="400" fill="#8a867d" text-anchor="end">latest pushes · public repos</text></g></svg>
