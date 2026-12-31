@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="350" viewBox="0 0 450 350" role="img" aria-label="document-analysis: Ask questions on PDFs with LLM-powered Q&amp;A and summaries"><title>document-analysis: Ask questions on PDFs with LLM-powered Q&amp;A and summaries</title><style>
+.rise{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+.fade{animation:fade .9s ease-out both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
+.growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
+.growy{transform-box:fill-box;transform-origin:50% 100%;animation:growy .8s cubic-bezier(.2,.8,.2,1) both}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 2.2s ease-in-out infinite alternate}
+.floaty{animation:floaty 5s ease-in-out infinite alternate}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 16s linear infinite}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes pop{from{opacity:0;transform:scale(.55)}60%{opacity:1;transform:scale(1.06)}to{opacity:1;transform:scale(1)}}
+@keyframes growx{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+@keyframes growy{from{opacity:0;transform:scaleY(0)}to{opacity:1;transform:scaleY(1)}}
+@keyframes pulse{from{opacity:.55;transform:scale(.82)}to{opacity:1;transform:scale(1.18)}}
+@keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-12px)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style><defs><clipPath id="c36"><rect class="fade" style="animation-delay:0.39s" x="8" y="8" width="434" height="334" rx="30"/></clipPath></defs><g clip-path="url(#c36)"><rect class="fade" style="animation-delay:0.44s" x="8" y="8" width="434" height="334" rx="30" fill="#ffffff"/><rect class="fade" style="animation-delay:0.49s" x="24" y="24" width="402" height="138" rx="20" fill="#5b34f2"/><text class="rise" style="animation-delay:0.06s" x="48" y="126" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="800" fill="#0d0d10" text-anchor="start">D</text><path class="fade" d="M300 122 L314 134 L328 122 L342 134 L356 122 L370 134 L384 122" fill="none" stroke="#0d0d10" stroke-width="3.5" stroke-linecap="round"/><circle class="pop" cx="392" cy="56" r="18" fill="#0d0d10"/><path class="fade" d="M386 62 L398 50 M391 49 L399 49 L399 57" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><text class="rise" style="animation-delay:0.11s" x="36" y="212" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="800" fill="#0d0d10" text-anchor="start">document-analysis</text><text class="rise" style="animation-delay:0.17s" x="36" y="246" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="400" fill="#6f6c66" text-anchor="start">Ask questions on PDFs with</text><text class="rise" style="animation-delay:0.22s" x="36" y="269" font-family="Arial,Helvetica,sans-serif" font-size="15.5" font-weight="400" fill="#6f6c66" text-anchor="start">LLM-powered Q&amp;A and summaries</text><circle class="pulse" style="animation-delay:0.60s" cx="44" cy="318" r="6" fill="#5b34f2"/><text class="rise" style="animation-delay:0.28s" x="60" y="324" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" font-weight="600" fill="#6f6c66" text-anchor="start">Python · LangChain</text><rect class="pop" style="animation-delay:0.55s" x="346" y="302" width="68" height="28" rx="14" fill="#c8f25a"/><text class="rise" style="animation-delay:0.33s" x="380" y="321" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="800" fill="#0d0d10" text-anchor="middle" letter-spacing="1">OPEN</text></g></svg>
