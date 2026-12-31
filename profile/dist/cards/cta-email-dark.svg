@@ -1,5 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="450" height="100" viewBox="0 0 450 100" role="img" aria-label="Email me"><title>Email me</title><style>
 .rise{animation:rise .55s cubic-bezier(.2,.8,.2,1) both}
+.cardin{animation:fade .45s ease-out both}
 .fade{animation:fade .9s ease-out both}
 .pop{transform-box:fill-box;transform-origin:center;animation:pop .55s cubic-bezier(.3,1.4,.5,1) both}
 .growx{transform-box:fill-box;transform-origin:0 50%;animation:growx .9s cubic-bezier(.2,.8,.2,1) both}
@@ -16,4 +17,4 @@
 @keyframes floaty{from{transform:translateY(0)}to{transform:translateY(-12px)}}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
-</style><defs><clipPath id="c73"><rect class="fade" style="animation-delay:0.07s" x="8" y="8" width="434" height="84" rx="30"/></clipPath></defs><g clip-path="url(#c73)"><rect class="fade" style="animation-delay:0.11s" x="8" y="8" width="434" height="84" rx="22" fill="#c8f25a"/><path class="spin" d="M404 37 Q406.34 47.66 417 50 Q406.34 52.34 404 63 Q401.66 52.34 391 50 Q401.66 47.66 404 37 Z" fill="#0d0d10"/><text class="rise" style="animation-delay:0.04s" x="225" y="62" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="800" fill="#0d0d10" text-anchor="middle">Email me →</text></g></svg>
+</style><defs><clipPath id="c73"><rect x="8" y="8" width="434" height="84" rx="30"/></clipPath></defs><g class="cardin" clip-path="url(#c73)"><rect x="8" y="8" width="434" height="84" rx="22" fill="#c8f25a"/><path class="spin" d="M404 37 Q406.34 47.66 417 50 Q406.34 52.34 404 63 Q401.66 52.34 391 50 Q401.66 47.66 404 37 Z" fill="#0d0d10"/><text x="225" y="62" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="800" fill="#0d0d10" text-anchor="middle">Email me →</text></g></svg>
