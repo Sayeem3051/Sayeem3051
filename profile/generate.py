@@ -63,6 +63,9 @@ def animate(body):
     return body
 
 def svg(w, h, label, body):
+    if w >= 300 and h >= 120:
+        body += sparkle(w-36, h-36, 11, LIME, "spin")
+        body += f'<circle class="pulse" cx="{w-62}" cy="{h-36}" r="4" fill="{ORANGE}"/>'
     cid = f"c{next(_counter)}"
     clipped = (f'<defs><clipPath id="{cid}"><rect x="8" y="8" width="{w-16}" height="{h-16}" rx="30"/></clipPath></defs>'
                f'<g clip-path="url(#c{cid[1:]})">{body}</g>')
@@ -103,7 +106,7 @@ def rings(cx, cy, radii, color="#26262e"):
     return "".join(f'<circle class="fade" cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{color}" stroke-width="1.5"/>' for r in radii)
 
 def arrow(cx, cy, fill="#0d0d10", color="#fbfaf5", r=17):
-    return (f'<circle class="pop" cx="{cx}" cy="{cy}" r="{r}" fill="{fill}"/>'
+    return (f'<circle class="pulse" cx="{cx}" cy="{cy}" r="{r}" fill="{fill}"/>'
             f'<path class="fade" d="M{cx-6} {cy+6} L{cx+6} {cy-6} M{cx-1} {cy-7} L{cx+7} {cy-7} L{cx+7} {cy+1}" '
             f'fill="none" stroke="{color}" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>')
 
@@ -170,15 +173,15 @@ save("stats", "48 public repositories, 9 followers, 6 stars earned, on GitHub si
 def activity(p):
     b = bg(450, 560, LIME)
     b += T(38, 62, "OPEN SOURCE · EVERY DAY", 13, "#3d4d12", 700, MONO, spacing=2) + wave(330, 56, 84, DARKBG)
-    b += T(34, 172, "Daily", 104, DARKBG, 800)
-    b += T(252, 128, "one real", 27, DARKBG, 700) + T(252, 162, "commit", 27, DARKBG, 700)
-    b += f'<rect x="38" y="204" width="216" height="46" rx="23" fill="{DARKBG}"/>'
-    b += T(146, 234, "Always Building", 20, LIME, 800, anchor="middle")
-    b += f'<circle class="fade" cx="356" cy="150" r="46" fill="none" stroke="{DARKBG}" stroke-width="10"/>'
-    b += T(356, 164, "3", 38, DARKBG, 800, anchor="middle")
-    b += T(356, 224, "ISSUES FILED", 11, "#3d4d12", 700, MONO, "middle", 1)
-    b += T(276, 234, "in repos I", 15, DARKBG, 600) + T(276, 256, "don't own", 15, DARKBG, 600)
-    b += dots(44, 292, 22, 4, DARKBG, gap=17, r=3.2)
+    b += T(34, 158, "Daily", 86, DARKBG, 800)
+    b += T(38, 196, "one real commit a day", 19, "#3d4d12", 700, MONO)
+    b += f'<rect x="38" y="216" width="216" height="46" rx="23" fill="{DARKBG}"/>'
+    b += T(146, 246, "Always Building", 20, LIME, 800, anchor="middle")
+    b += f'<circle class="fade" cx="362" cy="140" r="42" fill="none" stroke="{DARKBG}" stroke-width="10"/>'
+    b += T(362, 154, "3", 36, DARKBG, 800, anchor="middle")
+    b += T(362, 206, "ISSUES FILED", 11, "#3d4d12", 700, MONO, "middle", 1)
+    b += T(362, 230, "in repos I", 15, DARKBG, 600, anchor="middle") + T(362, 252, "don't own", 15, DARKBG, 600, anchor="middle")
+    b += dots(44, 300, 22, 3, DARKBG, gap=17, r=3.2)
     y = 392
     for repo, num in (("mitmproxy/mitmproxy", "#8801"), ("prometheus/client_python", "#1332"), ("docker/docker-py", "#3485")):
         b += check(54, y-6) + T(80, y, repo, 16.5, DARKBG, 700) + T(414, y, num, 14, "#3d4d12", 700, MONO, "end")
@@ -197,7 +200,7 @@ def languages(p):
     b += f'<rect class="pop" x="596" y="66" width="150" height="40" rx="20" fill="{LIME}" transform="rotate(-24 671 86)"/>'
     b += sparkle(764, 196, 30, "#ffffff", "spin") + dots(520, 52, 6, 4, "#0d4d80", gap=16, r=3)
     b += T(44, 64, "LANGUAGES · WHAT I BUILD WITH MOST", 13.5, "#083a63", 700, MONO, spacing=2)
-    b += T(40, 176, data[0][0], 112, DARKBG, 800) + T(438, 176, f"{data[0][1]}%", 52, "#ffffff", 800)
+    b += T(40, 172, data[0][0], 96, DARKBG, 800) + T(452, 172, f"{data[0][1]}%", 50, "#ffffff", 800)
     x = 44
     for name, pct, color in data:
         w = 812 * pct / 100
@@ -249,8 +252,8 @@ save("merges", "Latest open source issues in mitmproxy, prometheus and docker-py
 
 # ---------------- oss (teal) / graph (dark) ----------------
 def oss(p):
-    b = bg(900, 300, TEAL) + wave(392, 58, 84, DARKBG) + sparkle(512, 58, 12, DARKBG)
-    b += T(44, 62, "OPEN SOURCE · ISSUES INTO REPOS I DON'T OWN", 13.5, "#07594a", 700, MONO, spacing=2)
+    b = bg(900, 300, TEAL) + wave(500, 58, 84, DARKBG) + sparkle(620, 58, 12, DARKBG)
+    b += T(44, 62, "OPEN SOURCE · REPOS I DON'T OWN", 13.5, "#07594a", 700, MONO, spacing=2)
     b += T(40, 184, "3", 118, DARKBG, 800)
     b += T(140, 140, "open-source", 34, DARKBG, 800) + T(140, 182, "issues filed", 34, DARKBG, 800)
     b += T(44, 226, "with tested fixes ready", 16, "#07594a", 600)
@@ -358,7 +361,7 @@ save("more-experience", "Full profile on LinkedIn", more("Full profile on Linked
 # ---------------- headings / projects / shipped ----------------
 def head(title, sub):
     def make(p):
-        b = bg(900, 104, DARKBG) + sparkle(52, 52, 14, LIME)
+        b = bg(900, 104, DARKBG) + sparkle(52, 52, 14, LIME, "spin")
         b += T(82, 64, title, 30, "#fbfaf5", 800)
         b += T(856, 60, sub, 13.5, "#8a867d", 400, MONO, "end")
         return 900, 104, b
@@ -434,7 +437,7 @@ def blog(p):
     b += f'<path class="fade" d="M892 84 A126 126 0 0 0 766 202 L892 202 Z" fill="{ORANGE}"/>'
     b += sparkle(820, 150, 16, DARKBG)
     b += T(44, 64, "PORTFOLIO", 13, LIME if dark else "#5c8f00", 700, MONO, spacing=2.5)
-    b += T(42, 118, "Building cloud, AI and open source in public", 34, ink, 800)
+    b += T(42, 118, "Building cloud, AI and open source in public", 29, ink, 800)
     b += T(44, 162, "github.com/Sayeem3051/Portfolio", 16, "#8a867d", 500, MONO)
     return 900, 210, b
 save("blog", "Portfolio: building cloud, AI and open source in public", blog)
@@ -487,7 +490,7 @@ for key, label, value, glyph in SOCIALS:
 
 def footer(p):
     b = bg(900, 320, DARKBG) + wave(392, 66, 98, ORANGE)
-    b += f'<circle class="floaty" cx="726" cy="150" r="104" fill="{LIME}"/>'
+    b += f'<circle class="floaty" cx="762" cy="146" r="98" fill="{LIME}"/>'
     b += f'<rect class="pop" x="560" y="238" width="118" height="34" rx="17" fill="{ORANGE}" transform="rotate(32 619 255)"/>'
     b += sparkle(842, 52, 16, "#ffffff", "spin")
     b += T(48, 72, "LET'S TALK", 14, LIME, 700, MONO, spacing=3)
@@ -499,7 +502,7 @@ save("footer", "Let's build something together", footer)
 
 for key, label in (("email", "Email me"), ("linkedin", "LinkedIn"), ("github", "GitHub")):
     def cta(p, label=label):
-        b = f'<rect x="8" y="8" width="434" height="84" rx="22" fill="{LIME}"/>'
+        b = f'<rect x="8" y="8" width="434" height="84" rx="22" fill="{LIME}"/>' + sparkle(404, 50, 13, DARKBG, "spin")
         b += T(225, 62, label + " →", 23, DARKBG, 800, anchor="middle")
         return 450, 100, b
     save(f"cta-{key}", label, cta)
